@@ -11,3 +11,4 @@ Build from Dockerfile<br>
 第三行，在这个image之上运行的命令<br> 
 第四行，对外暴露的端口<br>
 第五行，起点，程序入口，这里是启动redis-ser<br>
+参看[Dockerfile笔记](https://www.docker.org.cn/dockerppt/114.html)
