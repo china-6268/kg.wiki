@@ -10,4 +10,4 @@ Build from Dockerfile<br>
 第二行，标识，比如作者是谁<br>
 第三行，在这个image之上运行的命令<br> 
 第四行，对外暴露的端口<br>
-第五行，七点，程序入口，这里是启动redis-ser<br>
+第五行，起点，程序入口，这里是启动redis-ser<br>
